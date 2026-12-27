@@ -13,3 +13,4 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+# Entry line verified against the bounty format limit.
