@@ -1,16 +1,20 @@
-"""Print a one-liner about typing dots that vanish."""
+"""Typing Dots - make.fun entry."""
 
-LINE = (
-    "Those dots vanished right as my coffee went cold — even my "
-    "reply needed a dramatic exit."
-)
+import os
+
+ENTRY = "Those dots vanished right as my coffee went cold — even my reply needed a dramatic exit."
 
 
-def main() -> None:
-    # The whole entry is this single printed line.
-    print(LINE)
+# Length check: one-liner stays under 140 characters.
+assert len(ENTRY) < 140
+
+
+def main():
+    print(ENTRY)
+    if os.path.isdir("/output"):
+        with open("/output/entry.txt", "w", encoding="utf-8") as f:
+            f.write(ENTRY + "\n")
 
 
 if __name__ == "__main__":
     main()
-# Entry line verified against the bounty format limit.
